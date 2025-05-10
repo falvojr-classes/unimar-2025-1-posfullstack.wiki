@@ -176,6 +176,36 @@ classDiagram
 
 #### Comportamentais
 - **Strategy:** Como escolher diferentes rotas no GPS
+
+```mermaid
+classDiagram
+    class ModelStrategy {
+        +generateResponse(prompt)
+    }
+
+    class AIChatbot {
+        - modelStrategy : ModelStrategy
+        +generateResponse(prompt)
+    }
+
+    class ChatGPTStrategy {
+        +generateResponse(prompt)
+    }
+
+    class ClaudeStrategy {
+        +generateResponse(prompt)
+    }
+
+    class CopilotStrategy {
+        +generateResponse(prompt)
+    }
+
+    AIChatbot --> ModelStrategy : uses
+    ModelStrategy <|-- ChatGPTStrategy
+    ModelStrategy <|-- ClaudeStrategy
+    ModelStrategy <|-- CopilotStrategy
+```
+
 - **Observer:** Como notificações de celular quando algo acontece
 
 ### Exemplo Prático - Strategy Pattern
