@@ -132,10 +132,46 @@ Como receitas de cozinha: quando você tem um problema específico (ex: cortar c
 
 #### Criacionais
 - **Singleton:** Como ter apenas um gerente na empresa
+
+```mermaid
+classDiagram
+    class SingletonLazy {
+        - SingletonLazy instance
+        - SingletonLazy()
+        + getInstance() SingletonLazy
+    }
+
+    note for SingletonLazy "Ensures a single instance, created on first request"
+```
+
 - **Factory Method:** Como uma fábrica que produz diferentes tipos de carros
 
 #### Estruturais
-- **Adapter:** Como um adaptador para tomada estrangeira
+- **Adapter:** Como um "Client" que espera trabalhar com uma interface conhecida, mas precisa adaptar algo diferente (extremamente comum em integrações entre APIs com convenções distintas, por exemplo).
+
+```mermaid
+classDiagram
+    class Target {
+        +request()
+    }
+
+    class Client {
+        +doWork(Target target)
+    }
+
+    class Adaptee {
+        +specialRequest()
+    }
+
+    class Adapter {
+        +request()
+    }
+
+    Client --> Target
+    Adapter ..|> Target
+    Adapter --> Adaptee
+```
+
 - **Decorator:** Como adicionar extras ao seu pedido de pizza
 
 #### Comportamentais
