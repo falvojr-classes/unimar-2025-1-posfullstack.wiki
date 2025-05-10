@@ -1,5 +1,3 @@
-# Dia 1 - Conceitos Fundamentais
-
 ## Clean Code
 
 ### O que é?
