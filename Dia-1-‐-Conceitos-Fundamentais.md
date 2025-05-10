@@ -23,7 +23,7 @@ public int calcularAreaRetangulo(int largura, int altura) {
 }
 ```
 
-### Princípios Essenciais:
+### Princípios Essenciais
 - **Nomes Descritivos:** Use nomes que expressem claramente o propósito
 - **Funções Pequenas:** Cada função deve fazer apenas uma coisa
 - **Sem Comentários Desnecessários:** O código deve ser auto-explicativo
@@ -142,7 +142,7 @@ Como receitas de cozinha: quando você tem um problema específico (ex: cortar c
 - **Strategy:** Como escolher diferentes rotas no GPS
 - **Observer:** Como notificações de celular quando algo acontece
 
-### Exemplo Prático - Strategy Pattern:
+### Exemplo Prático - Strategy Pattern
 
 ```java
 // Interface para diferentes estratégias de pagamento
@@ -193,7 +193,7 @@ Como fazer um bolo: primeiro você define como o bolo deve ficar (cor, sabor, te
 3. **Facilita refatoração:** Você pode mudar o código com segurança
 4. **Design melhor:** Força você a pensar no uso antes da implementação
 
-### Exemplo:
+### Exemplo
 ```java
 // Primeiro: escreva o teste
 @Test
@@ -223,7 +223,7 @@ Como construir uma casa:
 - **Green (Verde):** O construtor faz funcionar, mesmo que provisoriamente
 - **Refactor (Refatorar):** O acabamento é feito para deixar tudo bonito e bem estruturado
 
-### As Três Etapas:
+### As Três Etapas
 
 #### 1. 🔴 RED (Falha)
 - Escreva um teste que falha
@@ -269,7 +269,7 @@ public double dividir(int dividendo, int divisor) {
 2. **Green** te dá foco na solução mínima
 3. **Refactor** te permite melhorar sem medo
 
-### Analogia Visual:
+### Analogia Visual
 ```
 🔴 → 🟢 → 🔵 → 🔴 → 🟢 → 🔵 → ...
 Red  Green  Refactor  Red  Green  Refactor
