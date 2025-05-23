@@ -27,8 +27,6 @@ public int calcularAreaRetangulo(int largura, int altura) {
 * Código autoexplicativo (poucos comentários)
 * Formatação consistente
 
----
-
 ## SOLID
 
 SOLID são cinco princípios fundamentais que ajudam a criar código bem estruturado, flexível e fácil de manter.
@@ -105,8 +103,6 @@ class OrderService {
     }
 }
 ```
-
----
 
 ## Design Patterns
 
@@ -212,8 +208,6 @@ class AIChatbot {
 }
 ```
 
----
-
 ## TDD (Test-Driven Development)
 
 TDD é uma prática onde você escreve testes antes do código de produção, usando o ciclo Red-Green-Refactor:
@@ -228,8 +222,6 @@ Como construir uma casa:
 * Red: define o projeto da casa (teste que falha).
 * Green: constrói a estrutura básica rapidamente (código mínimo).
 * Refactor: faz o acabamento e melhorias na estrutura (refatoração).
-
----
 
 ## Conclusão
 
