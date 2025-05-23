@@ -1,4 +1,4 @@
-## Clean Code
+# Clean Code
 
 **O que é?**
 Clean Code (Código Limpo) é código fácil de entender, modificar e manter por qualquer desenvolvedor.
