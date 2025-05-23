@@ -27,11 +27,11 @@ public int calcularAreaRetangulo(int largura, int altura) {
 * Código autoexplicativo (poucos comentários)
 * Formatação consistente
 
-## SOLID
+# SOLID
 
 SOLID são cinco princípios fundamentais que ajudam a criar código bem estruturado, flexível e fácil de manter.
 
-### Single Responsibility (Responsabilidade Única)
+## Single Responsibility (Responsabilidade Única)
 
 **Uma classe deve ter apenas uma razão para mudar.**
 
@@ -49,7 +49,7 @@ class UserRepository { void save(User user) {} }
 class EmailService { void sendWelcomeEmail(User user) {} }
 ```
 
-### Open/Closed (Aberto/Fechado)
+## Open/Closed (Aberto/Fechado)
 
 **O código deve estar aberto para extensão, mas fechado para modificação.**
 
@@ -60,7 +60,7 @@ class CreditCardProcessor implements PaymentProcessor {}
 class PayPalProcessor implements PaymentProcessor {}
 ```
 
-### Liskov Substitution (Substituição de Liskov)
+## Liskov Substitution (Substituição de Liskov)
 
 **Classes derivadas devem ser substituíveis pelas suas classes base sem problemas.**
 
@@ -77,7 +77,7 @@ class FlyingBird extends Bird { void fly() {} }
 class Penguin extends Bird {} // não implementa fly, pois não voa
 ```
 
-### Interface Segregation (Segregação de Interface)
+## Interface Segregation (Segregação de Interface)
 
 **Interfaces grandes devem ser divididas em interfaces menores e específicas.**
 
@@ -90,7 +90,7 @@ interface Workable { void work(); }
 interface Feedable { void eat(); }
 ```
 
-### Dependency Inversion (Inversão de Dependência)
+## Dependency Inversion (Inversão de Dependência)
 
 **Dependa de abstrações, não de implementações concretas.**
 
@@ -104,11 +104,11 @@ class OrderService {
 }
 ```
 
-## Design Patterns
+# Design Patterns
 
 Design Patterns (Padrões de Projeto) são soluções testadas e comprovadas para resolver problemas comuns no desenvolvimento de software.
 
-### Criacionais
+## Criacionais
 
 * Singleton (feito em aula)
 * Factory Method
@@ -131,7 +131,7 @@ public class DatabaseConnection {
 }
 ```
 
-### Estruturais
+## Estruturais
 
 * Adapter (feito em aula)
 * Decorator
@@ -165,7 +165,7 @@ public class Client {
 }
 ```
 
-### Comportamentais
+## Comportamentais
 
 * Strategy (feito em aula)
 * Observer
@@ -208,7 +208,7 @@ class AIChatbot {
 }
 ```
 
-## TDD (Test-Driven Development)
+# TDD (Test-Driven Development)
 
 TDD é uma prática onde você escreve testes antes do código de produção, usando o ciclo Red-Green-Refactor:
 
@@ -223,7 +223,7 @@ Como construir uma casa:
 * Green: constrói a estrutura básica rapidamente (código mínimo).
 * Refactor: faz o acabamento e melhorias na estrutura (refatoração).
 
-## Conclusão
+# Conclusão
 
 Desenvolver software é como construir uma casa sólida e organizada:
 
