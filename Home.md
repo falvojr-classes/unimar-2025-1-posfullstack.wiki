@@ -1,5 +1,3 @@
-# Wiki Clean Code, Design Patterns e Qualidade de Software
-
 Esta Wiki está organizada em páginas específicas para cada uma das duas aulas da disciplina de "Clean Code, Design Patterns e Qualidade de Software" da Pós-Graduação FullStack da UNIMAR:
 
 * [Dia 1 - Clean Code, SOLID, Design Patterns e TDD](https://github.com/falvojr-classes/unimar-2025-1-posfullstack/wiki/Dia-1:-10%E2%80%9005%E2%80%902025)
@@ -7,11 +5,9 @@ Esta Wiki está organizada em páginas específicas para cada uma das duas aulas
 
 Esta disciplina visa proporcionar uma base sólida de boas práticas em desenvolvimento de software moderno, com ênfase em código limpo, princípios SOLID, padrões de projeto, testes automatizados e arquitetura de sistemas escaláveis, incluindo integrações com IA.
 
+# **Resumo das Aulas**
 
-
-## **Resumo das Aulas**
-
-### Dia 1 – **Clean Code, SOLID, Design Patterns e TDD**
+## Dia 1 – **Clean Code, SOLID, Design Patterns e TDD**
 
 No primeiro encontro, mergulhamos em como escrever código realmente limpo, aplicando os princípios SOLID e vários padrões de projeto para aumentar a qualidade, legibilidade e flexibilidade do software. Também colocamos em prática o TDD, com exemplos práticos de Java, para mostrar como testes automatizados contribuem para a evolução segura do código.
 
@@ -23,7 +19,7 @@ No primeiro encontro, mergulhamos em como escrever código realmente limpo, apli
 > **Objetivo:** Sair da aula sabendo como deixar seu código legível, fácil de manter, e pronto para crescer.
 
 
-### Dia 2 – **Clean Architecture, APIs e LLMs**
+## Dia 2 – **Clean Architecture, APIs e LLMs**
 
 No segundo dia, aplicamos todos os conceitos na prática com a construção de uma API moderna (Spring Boot) baseada em Clean Architecture, que integra modelos de IA como ChatGPT e Whisper (OpenAI) e Claude (Anthropic). Exploramos como separar responsabilidades no código, facilitar a integração de novas tecnologias e tornar o sistema evolutivo.
 
